@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rs - Flashscore Soccer
 // @namespace    http://tampermonkey.net/
-// @version      1.4.8.1
+// @version      1.4.9
 // @description  Flashscore Soccer modular para Rover. Odds directas, metadata no bloqueante, aliases robustos, AH/Total FT .0/.5 y orden Rover AWAY/HOME fijo.
 // @author       noeg
 // @match        *://www.roversport.net/adm/es/index.php*
@@ -29,7 +29,7 @@
     }
 
     const FS = {
-        VERSION: '1.4.8.1'
+        VERSION: '1.4.9'
     };
 
 
@@ -275,7 +275,12 @@ FS.text.TEAM_ALIASES = {
 
     // Stade Rennais FC (Rover) / Rennes (Flashscore)
     'stade rennais': 'rennes',
-    'rennes': 'rennes'
+    'rennes': 'rennes',
+
+    // FC Viktoria Plze (Rover) / Plzen (Flashscore)
+    'viktoria plze': 'plzen',
+    'viktoria plzen': 'plzen',
+    'plzen': 'plzen'
 };
 
 
@@ -2587,6 +2592,12 @@ FS.text.escapeHtml = function (value) {
             );
 
         if (!a || !b) {
+            return 0;
+        }
+
+        // Plzen exige identidad canonica exacta: no confundir con
+        // otros clubes Viktoria ni con equipos filiales como Plzen B.
+        if ((a === 'plzen' || b === 'plzen') && a !== b) {
             return 0;
         }
 
