@@ -49,6 +49,8 @@
 
     API_URL:
         'https://rover-flashscore-api.noogux.workers.dev',
+    API_KEY:
+        'RFS_8kV7p2NmQ4xL9cT6wH3zB5jY1sD0fG'
 
 
     DAILY_CACHE_MS: 5 * 60 * 1000,
