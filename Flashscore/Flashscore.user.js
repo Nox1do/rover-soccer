@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rs - Flashscore Soccer
 // @namespace    http://tampermonkey.net/
-// @version      1.4.9
+// @version      1.4.10
 // @description  Flashscore Soccer modular para Rover. Odds directas, metadata no bloqueante, aliases robustos, AH/Total FT .0/.5 y orden Rover AWAY/HOME fijo.
 // @author       noeg
 // @match        *://www.roversport.net/adm/es/index.php*
@@ -29,7 +29,7 @@
     }
 
     const FS = {
-        VERSION: '1.4.9'
+        VERSION: '1.4.10'
     };
 
 
@@ -280,7 +280,13 @@ FS.text.TEAM_ALIASES = {
     // FC Viktoria Plze (Rover) / Plzen (Flashscore)
     'viktoria plze': 'plzen',
     'viktoria plzen': 'plzen',
-    'plzen': 'plzen'
+    'plzen': 'plzen',
+
+    // Wolverhampton Wander (Rover) / Wolves (Flashscore)
+    'wolverhampton wander': 'wolverhampton wanderers',
+    'wolverhampton wanderers': 'wolverhampton wanderers',
+    'wolverhampton': 'wolverhampton wanderers',
+    'wolves': 'wolverhampton wanderers'
 };
 
 
@@ -2598,6 +2604,11 @@ FS.text.escapeHtml = function (value) {
         // Plzen exige identidad canonica exacta: no confundir con
         // otros clubes Viktoria ni con equipos filiales como Plzen B.
         if ((a === 'plzen' || b === 'plzen') && a !== b) {
+            return 0;
+        }
+
+        // Wolves requiere identidad exacta para excluir filiales y homonimos.
+        if ((a === 'wolverhampton wanderers' || b === 'wolverhampton wanderers') && a !== b) {
             return 0;
         }
 
