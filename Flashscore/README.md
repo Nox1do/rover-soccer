@@ -18,6 +18,8 @@ El nombre del userscript, namespace y ruta `Flashscore/Flashscore.user.js` deben
 
 ## Versionado
 
+- **1.4.10**: aliases exactos de Wolverhampton Wanderers / Wolves, incluyendo el nombre truncado de Rover. 33 comprobaciones locales correctas; se conservan atajos, mercados, orden AWAY/HOME y aliases anteriores. Pendiente de confirmación en Firefox/Rover real.
+
 - **1.4.8.1**: primera distribución en GitHub, basada en 1.4.8. URL de actualización permanente, clave Cloudflare almacenada en Tampermonkey, eliminación de la exposición de operaciones Cloudflare privilegiadas en la página. Sin cambios en los mercados ni aliases de 1.4.8.
 - **1.4.9**: aliases de Viktoria Plzeň y validación exacta de su identidad canónica para evitar otros clubes Viktoria y filiales. 22 comprobaciones locales, incluida la reproducción del RL2 de Bournemouth de -1.5 a -2.0 con cuotas simuladas. Pendiente de confirmación real en Firefox/Rover.
 - Mantener los cambios y las versiones anteriores en el historial Git. Probar antes de publicar en main.
