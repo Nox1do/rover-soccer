@@ -19,7 +19,7 @@ El nombre del userscript, namespace y ruta `Flashscore/Flashscore.user.js` deben
 ## Versionado
 
 - **1.4.8.1**: primera distribución en GitHub, basada en 1.4.8. URL de actualización permanente, clave Cloudflare almacenada en Tampermonkey, eliminación de la exposición de operaciones Cloudflare privilegiadas en la página. Sin cambios en los mercados ni aliases de 1.4.8.
-- La corrección de Plzeň prevista para 1.4.9 requiere validación antes de publicarse.
+- **1.4.9**: aliases de Viktoria Plzeň y validación exacta de su identidad canónica para evitar otros clubes Viktoria y filiales. 22 comprobaciones locales, incluida la reproducción del RL2 de Bournemouth de -1.5 a -2.0 con cuotas simuladas. Pendiente de confirmación real en Firefox/Rover.
 - Mantener los cambios y las versiones anteriores en el historial Git. Probar antes de publicar en main.
 - La lectura de vínculos y las consultas de odds no requieren la clave de escritura. Vincular/desvincular requiere configurar la clave autorizada.
 
