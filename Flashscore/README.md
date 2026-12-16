@@ -18,6 +18,8 @@ El nombre del userscript, namespace y ruta `Flashscore/Flashscore.user.js` deben
 
 ## Versionado
 
+- **1.4.11**: admite UEFA Conference League (incluida la fase de liga); invalida únicamente la caché del calendario para aplicar el filtro nuevo. 32 comprobaciones locales correctas con feed simulado; pendiente de comprobación en Firefox/Rover.
+
 - **1.4.10**: aliases exactos de Wolverhampton Wanderers / Wolves, incluyendo el nombre truncado de Rover. 33 comprobaciones locales correctas; se conservan atajos, mercados, orden AWAY/HOME y aliases anteriores. Pendiente de confirmación en Firefox/Rover real.
 
 - **1.4.8.1**: primera distribución en GitHub, basada en 1.4.8. URL de actualización permanente, clave Cloudflare almacenada en Tampermonkey, eliminación de la exposición de operaciones Cloudflare privilegiadas en la página. Sin cambios en los mercados ni aliases de 1.4.8.
