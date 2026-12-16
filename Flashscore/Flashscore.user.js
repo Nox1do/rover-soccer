@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rs - Flashscore Soccer
 // @namespace    http://tampermonkey.net/
-// @version      1.4.11
+// @version      1.4.12
 // @description  Flashscore Soccer modular para Rover. Odds directas, metadata no bloqueante, aliases robustos, AH/Total FT .0/.5 y orden Rover AWAY/HOME fijo.
 // @author       noeg
 // @match        *://www.roversport.net/adm/es/index.php*
@@ -29,7 +29,7 @@
     }
 
     const FS = {
-        VERSION: '1.4.11'
+        VERSION: '1.4.12'
     };
 
 
@@ -286,7 +286,22 @@ FS.text.TEAM_ALIASES = {
     'wolverhampton wander': 'wolverhampton wanderers',
     'wolverhampton wanderers': 'wolverhampton wanderers',
     'wolverhampton': 'wolverhampton wanderers',
-    'wolves': 'wolverhampton wanderers'
+    'wolves': 'wolverhampton wanderers',
+
+    // FC København (Rover) / FC Copenhagen (Flashscore)
+    'københavn': 'copenhagen',
+
+    // Heart of Midlothian (Rover) / Hearts (Flashscore)
+    'heart of midlothian': 'hearts',
+
+    // Kuopion Palloseura (Rover) / KuPS (Flashscore)
+    'kuopion palloseura': 'kups',
+
+    // FC Nordsjælland (Rover) / Nordsjaelland (Flashscore)
+    'nordsjælland': 'nordsjaelland',
+
+    // Sint-Truidense VV (Rover) / St. Truiden (Flashscore)
+    'sint truidense vv': 'st truiden'
 };
 
 
