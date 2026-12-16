@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rs - Flashscore Soccer
 // @namespace    http://tampermonkey.net/
-// @version      1.4.10
+// @version      1.4.11
 // @description  Flashscore Soccer modular para Rover. Odds directas, metadata no bloqueante, aliases robustos, AH/Total FT .0/.5 y orden Rover AWAY/HOME fijo.
 // @author       noeg
 // @match        *://www.roversport.net/adm/es/index.php*
@@ -29,7 +29,7 @@
     }
 
     const FS = {
-        VERSION: '1.4.10'
+        VERSION: '1.4.11'
     };
 
 
@@ -1063,6 +1063,19 @@ FS.text.escapeHtml = function (value) {
 
         {
             canonical:
+                'UEFA - Conference League',
+            country:
+                'europe',
+            patterns: [
+                /^conference league$/,
+                /^conference league league phase$/,
+                /^uefa conference league$/,
+                /^uefa conference league league phase$/
+            ]
+        },
+
+        {
+            canonical:
                 'UEFA - European Championship',
             country:
                 'europe',
@@ -1336,7 +1349,7 @@ FS.text.escapeHtml = function (value) {
     };
 
     FS.daily.cacheKey = function (dateKey) {
-        return `fs_daily_ny_v4_${dateKey}`;
+        return `fs_daily_ny_v5_${dateKey}`;
     };
 
     FS.daily.getCached = function (dateKey) {
