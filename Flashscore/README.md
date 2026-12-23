@@ -18,6 +18,8 @@ El nombre del userscript, namespace y ruta `Flashscore/Flashscore.user.js` deben
 
 ## Versionado
 
+- **1.4.13**: admite los playoffs de Apertura y Clausura de la Primera División de Costa Rica (MOD 05). Invalida únicamente la caché del calendario (MOD 06). 31 comprobaciones locales correctas, incluida la reproducción con feed simulado de Alajuelense - Cartagines del 23/12/2026. Pendiente de validación real en Firefox/Rover.
+
 - **1.4.12**: cinco aliases exactos en MOD 02 para FC København, Heart of Midlothian, Kuopion Palloseura, FC Nordsjælland y Sint-Truidense VV. Validados los 18 encuentros de Conference League del 17/12/2026 con nombres del calendario público de Flashscore: 440 comprobaciones locales, incluido el orden AWAY/HOME, búsqueda y rechazo de encuentros cruzados. No se modifican otros módulos; pendiente de comprobación real en Firefox/Rover.
 
 - **1.4.11**: admite UEFA Conference League (incluida la fase de liga); invalida únicamente la caché del calendario para aplicar el filtro nuevo. 32 comprobaciones locales correctas con feed simulado; pendiente de comprobación en Firefox/Rover.
