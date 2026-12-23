@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Rs - Flashscore Soccer
 // @namespace    http://tampermonkey.net/
-// @version      1.4.12
+// @version      1.4.13
 // @description  Flashscore Soccer modular para Rover. Odds directas, metadata no bloqueante, aliases robustos, AH/Total FT .0/.5 y orden Rover AWAY/HOME fijo.
 // @author       noeg
 // @match        *://www.roversport.net/adm/es/index.php*
@@ -29,7 +29,7 @@
     }
 
     const FS = {
-        VERSION: '1.4.12'
+        VERSION: '1.4.13'
     };
 
 
@@ -865,7 +865,8 @@ FS.text.escapeHtml = function (value) {
             patterns: [
                 /^primera division$/,
                 /^primera division apertura$/,
-                /^primera division clausura$/
+                /^primera division clausura$/,
+                /^primera division (?:apertura|clausura) (?:play offs|playoffs)$/
             ]
         },
 
@@ -1364,7 +1365,7 @@ FS.text.escapeHtml = function (value) {
     };
 
     FS.daily.cacheKey = function (dateKey) {
-        return `fs_daily_ny_v5_${dateKey}`;
+        return `fs_daily_ny_v6_${dateKey}`;
     };
 
     FS.daily.getCached = function (dateKey) {
